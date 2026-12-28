@@ -1,0 +1,48 @@
+.biography section {
+  padding: var(--panel-padding);
+  margin-bottom: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--panel-radius);
+}
+
+.biography h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+}
+
+.biography ul {
+  padding-left: 24px;
+}
+
+.biography li {
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+/* Первый пункт выделяем только псевдоклассом. */
+.biography li:first-child {
+  background: var(--highlight);
+  color: var(--accent);
+  font-weight: bold;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+}
+
+.biography-details {
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+/* Псевдокласс выбирает первый strong в каждом абзаце описания. */
+.biography p strong:first-of-type {
+  background: var(--highlight);
+  color: var(--accent);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* При наведении ключевой фрагмент дополнительно подчёркивается. */
+.biography p strong:hover {
+  text-decoration: underline;
+}

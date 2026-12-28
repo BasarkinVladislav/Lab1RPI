@@ -1,0 +1,58 @@
+.person {
+  display: grid;
+  grid-template-columns: minmax(0, 224px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 48px);
+  margin-bottom: 32px;
+  padding: var(--panel-padding);
+  border: 1px solid var(--border);
+  border-radius: var(--panel-radius);
+  background: linear-gradient(125deg, var(--highlight), var(--surface) 72%);
+}
+
+.person-photo {
+  margin: 0;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.person-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.person-photo figcaption {
+  margin: 8px 4px 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.person h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.person-full-name {
+  color: var(--muted);
+}
+
+.person > div > a {
+  font-weight: bold;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .person {
+    grid-template-columns: 1fr;
+  }
+
+  .person-photo {
+    max-width: 224px;
+  }
+}

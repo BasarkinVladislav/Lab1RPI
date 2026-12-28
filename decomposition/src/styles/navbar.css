@@ -1,0 +1,20 @@
+.navbar {
+  background: #2c3e50;
+  padding: 1rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* disabled ставится только на кнопку уже открытой страницы. */
+.navbar .button:disabled {
+  background-color: #1d608c;
+  cursor: default;
+  box-shadow: inset 0 -3px 0 #fff;
+}

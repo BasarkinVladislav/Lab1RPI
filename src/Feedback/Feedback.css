@@ -1,0 +1,49 @@
+.feedback {
+  padding: var(--panel-padding);
+  margin-bottom: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--panel-radius);
+}
+
+.feedback h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+}
+
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+}
+
+.feedback input,
+.feedback textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+}
+
+.feedback textarea {
+  resize: vertical;
+}
+
+.feedback input:focus-visible,
+.feedback textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.feedback button {
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+.feedback-notice {
+  margin-top: 16px;
+}

@@ -1,0 +1,21 @@
+.wikipedia {
+  padding: var(--panel-padding);
+  margin-bottom: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--panel-radius);
+}
+
+.wikipedia h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+}
+
+.wikipedia-text {
+  white-space: pre-line;
+}
+
+.wikipedia button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

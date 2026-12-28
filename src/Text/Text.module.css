@@ -1,0 +1,6 @@
+.base {
+    color: blue;
+    &:hover{
+        background-color: bis;
+    }   
+}

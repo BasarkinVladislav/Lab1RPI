@@ -1,0 +1,104 @@
+.app {
+  --background: #f1f5f4;
+  --surface: #fcfefd;
+  --text: #202e2c;
+  --muted: #4a625e;
+  --accent: #176056;
+  --highlight: #e0f0eb;
+  --border: #cfdfda;
+  --panel-padding: clamp(20px, 4vw, 36px);
+  --panel-radius: 16px;
+  min-height: 100vh;
+  color: var(--text);
+  background: var(--background);
+}
+
+/* При появлении класса dark меняются цвета всей страницы. */
+.dark {
+  --background: #14201e;
+  --surface: #1c2a27;
+  --text: #edf5f2;
+  --muted: #b6cbc4;
+  --accent: #95decc;
+  --highlight: #283f38;
+  --border: #3c564e;
+  color-scheme: dark;
+}
+
+.header {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-name {
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.header nav a {
+  font-size: 15px;
+  text-underline-offset: 4px;
+}
+
+.app a {
+  color: var(--accent);
+}
+
+.app a:hover {
+  text-decoration: underline;
+}
+
+.app button {
+  padding: 10px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.app button:hover {
+  background: var(--highlight);
+}
+
+.app a:focus-visible,
+.app button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 48px) 24px;
+}
+
+.footer {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
